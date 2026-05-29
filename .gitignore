@@ -1,15 +1,2 @@
 /.next/*
 /node_modules/**/*
-/dist
-/build
-/out
-/next-env.d.ts
-/next.config.ts
-/package-lock.json
-/package.json
-/README.md
-/tsconfig.json
-/tsconfig.node.json
-/tsconfig.app.json
-/tsconfig.base.json
-
