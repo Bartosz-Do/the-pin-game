@@ -58,6 +58,12 @@ export default function HomePage() {
 
     setGuesses(prev => [{ text: data }, ...prev]);
     setPinNumbers([]);
+
+    console.log(correctPin);
+
+    if (pinNumbers.length === splitedCorrectPin.length && data.every(el => el.color === "green")) {
+      setLengthStatus("You win!");
+    }
   };
 
   useEffect(() => {
